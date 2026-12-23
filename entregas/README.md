@@ -2,7 +2,7 @@
 
 El desarrollo de la **Guía de Prácticas #01** (`UEA-L-UFPTI-015`) se organiza en **4 entregas parciales e incrementales**. Cada entrega construye sobre los resultados de la anterior hasta conformar el informe final, la presentación y el video requeridos al cierre de la semana 16.
 
-> **Estado actual:** Estructura creada. **Pendiente definir la organización (real o ficticia)** antes de comenzar con la Entrega 01.
+> **Estado actual:** **Entrega 01 completada en Markdown** sobre el **GADIP Municipio de Cayambe** (corte LOTAIP noviembre 2026). Pendiente grabar el video de la Entrega 01 y continuar con la Entrega 02.
 
 ---
 

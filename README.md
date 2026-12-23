@@ -1,6 +1,6 @@
 # Guía de Prácticas #01 — Seguridad Informática (UEA)
 
-> **Estado del proyecto:** Análisis de la guía completado. **Pendiente definir la organización (real o ficticia)** con la que se desarrollará el trabajo. Ninguna actividad de la práctica ha sido ejecutada todavía.
+> **Estado del proyecto:** Organización definida: **GADIP Municipio de Cayambe** (Pichincha, Ecuador — fuentes públicas LOTAIP noviembre 2026). **Entrega 01 completada en Markdown** en [`entregas/entrega-01-contexto-y-riesgos/`](entregas/entrega-01-contexto-y-riesgos/README.md). Entregas 02 a 04 pendientes.
 
 La guía oficial en PDF debe colocarse en la carpeta [`guia/`](guia/).
 
